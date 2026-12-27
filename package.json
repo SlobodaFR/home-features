@@ -28,7 +28,6 @@
   },
   "allowScripts": {
     "better-sqlite3": true,
-    "esbuild": true,
     "fsevents": false,
     "@swc/core": true
   },
